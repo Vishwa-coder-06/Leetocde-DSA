@@ -317,6 +317,7 @@ ECE Student
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 | [1922-count-good-numbers](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1922-count-good-numbers/) | Medium |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
+| [3492-maximum-containers-on-a-ship](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/3492-maximum-containers-on-a-ship/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3870-count-commas-in-range](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/3870-count-commas-in-range/) | Easy |
 ## Dynamic Programming
