@@ -57,6 +57,7 @@ ECE Student
 | [0643-maximum-average-subarray-i](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0682-baseball-game](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0682-baseball-game/) | Easy |
 | [0695-max-area-of-island](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0695-max-area-of-island/) | Medium |
+| [0705-design-hashset](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0705-design-hashset/) | Easy |
 | [0724-find-pivot-index](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0733-flood-fill/) | Easy |
 | [0739-daily-temperatures](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0739-daily-temperatures/) | Medium |
@@ -206,6 +207,7 @@ ECE Student
 | [0525-contiguous-array](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0525-contiguous-array/) | Medium |
 | [0575-distribute-candies](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0575-distribute-candies/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0705-design-hashset](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0705-design-hashset/) | Easy |
 | [0771-jewels-and-stones](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0771-jewels-and-stones/) | Easy |
 | [0804-unique-morse-code-words](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0804-unique-morse-code-words/) | Easy |
 | [0819-most-common-word](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0819-most-common-word/) | Easy |
@@ -385,6 +387,7 @@ ECE Student
 | [0173-binary-search-tree-iterator](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0705-design-hashset](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0705-design-hashset/) | Easy |
 | [0933-number-of-recent-calls](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1172-dinner-plate-stacks](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1172-dinner-plate-stacks/) | Hard |
 | [1357-apply-discount-every-n-orders](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
@@ -409,6 +412,7 @@ ECE Student
 | [0143-reorder-list](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0143-reorder-list/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0328-odd-even-linked-list](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0328-odd-even-linked-list/) | Medium |
+| [0705-design-hashset](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0705-design-hashset/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -884,6 +888,7 @@ ECE Student
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0187-repeated-dna-sequences/) | Medium |
+| [0705-design-hashset](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0705-design-hashset/) | Easy |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
