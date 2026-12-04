@@ -313,6 +313,7 @@ ECE Student
 | [0264-ugly-number-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0264-ugly-number-ii/) | Medium |
 | [0282-expression-add-operators](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0282-expression-add-operators/) | Hard |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [0441-arranging-coins](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0441-arranging-coins/) | Easy |
 | [0537-complex-number-multiplication](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0537-complex-number-multiplication/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
@@ -366,6 +367,7 @@ ECE Student
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0441-arranging-coins](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0441-arranging-coins/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
