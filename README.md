@@ -31,6 +31,7 @@ ECE Student
 | [0040-combination-sum-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0051-n-queens/) | Hard |
 | [0057-insert-interval](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0057-insert-interval/) | Medium |
+| [0059-spiral-matrix-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0078-subsets](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0079-word-search/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
@@ -476,6 +477,7 @@ ECE Student
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0059-spiral-matrix-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0537-complex-number-multiplication](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0537-complex-number-multiplication/) | Medium |
 | [0682-baseball-game](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0682-baseball-game/) | Easy |
 | [0832-flipping-an-image](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0832-flipping-an-image/) | Easy |
@@ -703,6 +705,7 @@ ECE Student
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0037-sudoku-solver/) | Hard |
+| [0059-spiral-matrix-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0079-word-search](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0079-word-search/) | Medium |
 | [0130-surrounded-regions](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0200-number-of-islands/) | Medium |
