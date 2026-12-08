@@ -33,6 +33,7 @@ ECE Student
 | [0051-n-queens](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0051-n-queens/) | Hard |
 | [0057-insert-interval](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0057-insert-interval/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0066-plus-one](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0066-plus-one/) | Easy |
 | [0078-subsets](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0079-word-search/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
@@ -312,6 +313,7 @@ ECE Student
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0050-powx-n/) | Medium |
+| [0066-plus-one](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0066-plus-one/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0171-excel-sheet-column-number/) | Easy |
