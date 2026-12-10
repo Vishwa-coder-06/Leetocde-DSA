@@ -15,7 +15,6 @@ class Solution {
                 ver2=ver2*10+(version2.charAt(j)-'0');
                 j++;
             }
-            System.out.println("v1:"+ver1+",v2:"+ver2);
             if(ver1>ver2) return 1;
             if(ver1<ver2) return-1;
             if(i<n1 && version1.charAt(i)=='.') i++;
