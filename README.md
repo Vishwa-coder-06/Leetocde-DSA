@@ -321,6 +321,7 @@ ECE Student
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0050-powx-n/) | Medium |
+| [0062-unique-paths](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0066-plus-one/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0168-excel-sheet-column-title/) | Easy |
@@ -348,6 +349,7 @@ ECE Student
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0022-generate-parentheses/) | Medium |
+| [0062-unique-paths](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0062-unique-paths/) | Medium |
 | [0120-triangle](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0120-triangle/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0131-palindrome-partitioning/) | Medium |
@@ -965,5 +967,6 @@ ECE Student
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0062-unique-paths](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0062-unique-paths/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 <!---LeetCode Topics End-->
