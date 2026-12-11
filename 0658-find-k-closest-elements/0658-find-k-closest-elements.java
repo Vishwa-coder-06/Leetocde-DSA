@@ -1,18 +1,14 @@
 class Solution {
     public List<Integer> findClosestElements(int[] arr, int k, int x) {
-        PriorityQueue<Integer> pq=new PriorityQueue<>((a,b)->{
-            long disA=Math.abs((long)a-x);
-            long disB=Math.abs((long)b-x);
-            if(disA!=disB) return Long.compare(disB,disA);
-            return Integer.compare(b,a);
-        });
-        for(int num:arr){
-            pq.offer(num);
-            if(pq.size()>k) pq.poll();
+        int l=0;
+        int r=arr.length-k;
+        while(l<r){
+            int mid=(l+r)/2;
+            if((long)x-arr[mid]>arr[mid+k]-(long)x) l=mid+1;
+            else r=mid;
         }
-        List<Integer>res=new ArrayList<>(pq);
-        Collections.sort(res);
+        List<Integer>res=new ArrayList<>();
+        for(int i=l;i<l+k;i++) res.add(arr[i]);
         return res;
-        
     }
 }
