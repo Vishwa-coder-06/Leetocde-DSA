@@ -7,10 +7,9 @@ class Solution {
         boolean[] dp=new boolean[tar+1];
         dp[0]=true;
         for(int num:nums){
-            for(int s=tar;s>=num;s--){
-                if(dp[s-num]) dp[s]=true;
+            for(int i=tar;i>=num;i--){
+                dp[i]=dp[i]||dp[i-num];
             }
-            if(dp[tar]) return true;
         }
         return dp[tar];
     }
