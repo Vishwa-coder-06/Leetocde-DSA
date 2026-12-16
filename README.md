@@ -144,6 +144,7 @@ ECE Student
 | [0165-compare-version-numbers](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0165-compare-version-numbers/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0392-is-subsequence](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0392-is-subsequence/) | Easy |
+| [0443-string-compression](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0443-string-compression/) | Medium |
 | [0455-assign-cookies](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/master/0455-assign-cookies) |
 | [0481-magical-string](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0481-magical-string/) | Medium |
 | [0541-reverse-string-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0541-reverse-string-ii/) | Easy |
@@ -274,6 +275,7 @@ ECE Student
 | [0392-is-subsequence](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0392-is-subsequence/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0409-longest-palindrome](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0409-longest-palindrome/) | Easy |
+| [0443-string-compression](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0443-string-compression/) | Medium |
 | [0481-magical-string](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0481-magical-string/) | Medium |
 | [0537-complex-number-multiplication](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0537-complex-number-multiplication/) | Medium |
 | [0541-reverse-string-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0541-reverse-string-ii/) | Easy |
