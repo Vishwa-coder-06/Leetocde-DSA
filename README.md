@@ -59,6 +59,7 @@ ECE Student
 | [0463-island-perimeter](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0463-island-perimeter/) | Easy |
 | [0473-matchsticks-to-square](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0473-matchsticks-to-square/) | Medium |
 | [0494-target-sum](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0494-target-sum/) | Medium |
+| [0523-continuous-subarray-sum](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0525-contiguous-array/) | Medium |
 | [0526-beautiful-arrangement](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0575-distribute-candies](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0575-distribute-candies/) | Easy |
@@ -226,6 +227,7 @@ ECE Student
 | [0387-first-unique-character-in-a-string](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0409-longest-palindrome](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0409-longest-palindrome/) | Easy |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
+| [0523-continuous-subarray-sum](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0525-contiguous-array/) | Medium |
 | [0575-distribute-candies](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0575-distribute-candies/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
@@ -344,6 +346,7 @@ ECE Student
 | [0282-expression-add-operators](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0282-expression-add-operators/) | Hard |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0441-arranging-coins](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0441-arranging-coins/) | Easy |
+| [0523-continuous-subarray-sum](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0537-complex-number-multiplication](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0537-complex-number-multiplication/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0762-prime-number-of-set-bits-in-binary-representation/) | Easy |
@@ -438,6 +441,7 @@ ECE Student
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0523-continuous-subarray-sum](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0525-contiguous-array/) | Medium |
 | [0724-find-pivot-index](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0724-find-pivot-index/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -970,6 +974,7 @@ ECE Student
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0523-continuous-subarray-sum](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0523-continuous-subarray-sum/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
