@@ -34,6 +34,7 @@ ECE Student
 | [0051-n-queens](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0051-n-queens/) | Hard |
 | [0057-insert-interval](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0057-insert-interval/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0063-unique-paths-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0063-unique-paths-ii/) | Medium |
 | [0066-plus-one](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0066-plus-one/) | Easy |
 | [0078-subsets](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0079-word-search/) | Medium |
@@ -374,6 +375,7 @@ ECE Student
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0062-unique-paths](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0062-unique-paths/) | Medium |
+| [0063-unique-paths-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0063-unique-paths-ii/) | Medium |
 | [0120-triangle](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0120-triangle/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0131-palindrome-partitioning/) | Medium |
@@ -777,6 +779,7 @@ ECE Student
 | [0036-valid-sudoku](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0037-sudoku-solver/) | Hard |
 | [0059-spiral-matrix-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0063-unique-paths-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0063-unique-paths-ii/) | Medium |
 | [0079-word-search](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0079-word-search/) | Medium |
 | [0130-surrounded-regions](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0200-number-of-islands/) | Medium |
