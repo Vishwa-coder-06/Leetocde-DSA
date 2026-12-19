@@ -481,6 +481,7 @@ ECE Student
 | [0203-remove-linked-list-elements](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0328-odd-even-linked-list](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0328-odd-even-linked-list/) | Medium |
 | [0705-design-hashset](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0705-design-hashset/) | Easy |
+| [0725-split-linked-list-in-parts](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0725-split-linked-list-in-parts/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
