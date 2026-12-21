@@ -361,6 +361,7 @@ ECE Student
 | [0282-expression-add-operators](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0282-expression-add-operators/) | Hard |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0441-arranging-coins](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0441-arranging-coins/) | Easy |
+| [0445-add-two-numbers-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0537-complex-number-multiplication](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0537-complex-number-multiplication/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
@@ -481,6 +482,7 @@ ECE Student
 | [0160-intersection-of-two-linked-lists](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0328-odd-even-linked-list](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0328-odd-even-linked-list/) | Medium |
+| [0445-add-two-numbers-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0705-design-hashset](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0705-design-hashset/) | Easy |
 | [0725-split-linked-list-in-parts](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0725-split-linked-list-in-parts/) | Medium |
 ## Recursion
@@ -529,6 +531,7 @@ ECE Student
 | [0224-basic-calculator](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0224-basic-calculator/) | Hard |
 | [0227-basic-calculator-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0316-remove-duplicate-letters](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0316-remove-duplicate-letters/) | Medium |
+| [0445-add-two-numbers-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0682-baseball-game](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0682-baseball-game/) | Easy |
 | [0739-daily-temperatures](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0739-daily-temperatures/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0844-backspace-string-compare/) | Easy |
