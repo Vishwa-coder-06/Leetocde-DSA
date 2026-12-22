@@ -76,6 +76,7 @@ ECE Student
 | [0766-toeplitz-matrix](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0766-toeplitz-matrix/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0804-unique-morse-code-words](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0804-unique-morse-code-words/) | Easy |
+| [0817-linked-list-components](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0817-linked-list-components/) | Medium |
 | [0819-most-common-word](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0819-most-common-word/) | Easy |
 | [0821-shortest-distance-to-a-character](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [0832-flipping-an-image](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0832-flipping-an-image/) | Easy |
@@ -244,6 +245,7 @@ ECE Student
 | [0771-jewels-and-stones](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0771-jewels-and-stones/) | Easy |
 | [0791-custom-sort-string](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0791-custom-sort-string/) | Medium |
 | [0804-unique-morse-code-words](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0804-unique-morse-code-words/) | Easy |
+| [0817-linked-list-components](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0817-linked-list-components/) | Medium |
 | [0819-most-common-word](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0819-most-common-word/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0890-find-and-replace-pattern](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0890-find-and-replace-pattern/) | Medium |
@@ -488,6 +490,7 @@ ECE Student
 | [0445-add-two-numbers-ii](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0705-design-hashset](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0705-design-hashset/) | Easy |
 | [0725-split-linked-list-in-parts](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0725-split-linked-list-in-parts/) | Medium |
+| [0817-linked-list-components](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0817-linked-list-components/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
