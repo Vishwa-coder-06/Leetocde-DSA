@@ -204,6 +204,7 @@ ECE Student
 | [0015-3sum](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0015-3sum/) | Medium |
 | [0455-assign-cookies](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/master/0455-assign-cookies) |
 | [0658-find-k-closest-elements](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0658-find-k-closest-elements/) | Medium |
+| [0791-custom-sort-string](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0791-custom-sort-string/) | Medium |
 | [0853-car-fleet](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0853-car-fleet/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0881-boats-to-save-people/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0905-sort-array-by-parity/) | Easy |
@@ -241,6 +242,7 @@ ECE Student
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0705-design-hashset](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0705-design-hashset/) | Easy |
 | [0771-jewels-and-stones](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0771-jewels-and-stones/) | Easy |
+| [0791-custom-sort-string](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0791-custom-sort-string/) | Medium |
 | [0804-unique-morse-code-words](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0804-unique-morse-code-words/) | Easy |
 | [0819-most-common-word](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0819-most-common-word/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
@@ -297,6 +299,7 @@ ECE Student
 | [0696-count-binary-substrings](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0696-count-binary-substrings/) | Easy |
 | [0771-jewels-and-stones](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0771-jewels-and-stones/) | Easy |
 | [0784-letter-case-permutation](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0784-letter-case-permutation/) | Medium |
+| [0791-custom-sort-string](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0791-custom-sort-string/) | Medium |
 | [0804-unique-morse-code-words](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0804-unique-morse-code-words/) | Easy |
 | [0819-most-common-word](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0819-most-common-word/) | Easy |
 | [0821-shortest-distance-to-a-character](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0821-shortest-distance-to-a-character/) | Easy |
