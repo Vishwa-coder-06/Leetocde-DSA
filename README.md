@@ -493,6 +493,7 @@ ECE Student
 | [0725-split-linked-list-in-parts](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0725-split-linked-list-in-parts/) | Medium |
 | [0817-linked-list-components](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/0817-linked-list-components/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
+| [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
