@@ -315,6 +315,7 @@ ECE Student
 | [1021-remove-outermost-parentheses](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 | [1328-break-a-palindrome](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1328-break-a-palindrome/) | Medium |
 | [1332-remove-palindromic-subsequences](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1332-remove-palindromic-subsequences/) | Easy |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
@@ -550,6 +551,7 @@ ECE Student
 | [1021-remove-outermost-parentheses](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1172-dinner-plate-stacks](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1172-dinner-plate-stacks/) | Hard |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/Vishwa-coder-06/Leetocde-DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
